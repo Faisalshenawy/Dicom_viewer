@@ -1,0 +1,8 @@
+streamlit>=1.40
+SimpleITK>=2.3
+numpy>=1.26
+scikit-image>=0.24
+plotly>=5.24
+pandas>=2.2
+TotalSegmentator>=2.7
+dicom2nifti>=2.6
